@@ -2,7 +2,7 @@
 
 Source for [omnicom-digital.github.io](https://omnicom-digital.github.io), the open-source and developer showcase of OMNICOM s.r.o.
 
-It features the [GLPI MCP Server plugin](https://github.com/OMNICOM-Digital/mcpserver) and its free, read-only edition [MCP Server Lite](https://github.com/OMNICOM-Digital/mcpserver-lite).
+It features the [GLPI MCP Server plugin](https://github.com/OMNICOM-Digital/mcpserver), its free, read-only edition [MCP Server Lite](https://github.com/OMNICOM-Digital/mcpserver-lite), and [Email Ticket Cleaner for GLPI](https://github.com/OMNICOM-Digital/emailticketcleaner).
 
 ## Files
 
