@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OMNICOM · Open Source</title>
-<meta name="description" content="OMNICOM builds tooling for the ITSM/ESM ecosystem, including the GLPI MCP Server plugin that connects GLPI to AI assistants and its free, read-only edition, MCP Server Lite.">
+<meta name="description" content="OMNICOM builds tooling for the ITSM/ESM ecosystem, including the GLPI MCP Server plugin that connects GLPI to AI assistants, its free, read-only edition MCP Server Lite, and Email Ticket Cleaner for GLPI.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 105 70'%3E%3Crect width='105' height='70' fill='%23000000'/%3E%3Ccircle cx='40' cy='35' r='23' fill='none' stroke='%23c61f40' stroke-width='15'/%3E%3Cpath d='M88.1,42.8 A23,23 0 1,1 88.1,27.2' fill='none' stroke='%23c61f40' stroke-width='15'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,6 +176,56 @@
         </p>
       </div>
 
+      <div class="project-card lite" id="email-ticket-cleaner">
+        <div class="project-card-head">
+          <h3>Email Ticket Cleaner for GLPI</h3>
+          <span class="status status-free">v1.0.0 · Free</span>
+        </div>
+        <p class="project-desc">
+          A GLPI plugin that <strong>cleans emails imported by the mail collector</strong>, for new tickets
+          and followups, so the ticket timeline shows only what the sender actually wrote. Open source
+          under GPLv3, free for everyone.
+        </p>
+
+        <div class="project-detail-grid">
+          <div>
+            <h4>What it removes</h4>
+            <ul>
+              <li>Signatures, logos, social icons and legal disclaimers, recognized by the markers Outlook, Gmail, Apple Mail and Thunderbird add</li>
+              <li>Quoted reply and forward threads</li>
+              <li>Text after a sign-off phrase such as "Best regards" (editable list)</li>
+              <li>Banners like Microsoft 365's "You don't often get email from" notice</li>
+              <li>Fonts, colours and other heavy formatting, plus remote images (tracking pixels)</li>
+              <li>Your own regex rules, applied to the message text or the ticket title</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Safe by default</h4>
+            <ul>
+              <li><strong>Keeps what matters</strong>: text, links, lists, tables, pasted screenshots and real attachments</li>
+              <li><strong>Fail-safe</strong>: if cleaning fails or would leave too little text, the original email is kept unchanged</li>
+              <li>Only mail-collector imports are cleaned; tickets from the web interface, API or forms, and later edits, are never changed</li>
+              <li>GLPI 11.0.11 to 11.0.x, on-premise and GLPI Network Cloud, PHP 8.2+</li>
+              <li>Security fixes until at least 30 Nov 2031</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="project-tags">
+          <span class="tag">PHP</span>
+          <span class="tag">GLPI Plugin</span>
+          <span class="tag">Mail Collector</span>
+          <span class="tag">GPLv3</span>
+        </div>
+
+        <p class="project-note">
+          Free download.
+          <a href="https://github.com/OMNICOM-Digital/emailticketcleaner/releases/latest" target="_blank" rel="noopener">Download the latest release</a>
+          or <a href="https://github.com/OMNICOM-Digital/emailticketcleaner" target="_blank" rel="noopener">view the source</a>.
+          GLPI 12 support is planned for 1.1.0. No support SLA; questions go to sales@omnicom.digital.
+        </p>
+      </div>
+
       <div class="project-grid">
         <div class="project-card">
           <div class="project-card-head">
@@ -240,7 +290,7 @@
           We work across the ITSM/ESM tool landscape, with particular depth in <strong>GLPI</strong>,
           alongside Ausemio, HaloITSM, Lansweeper and Xurrent. Alongside client delivery, we build and
           open-source the tooling that makes that work repeatable, starting with the GLPI MCP Server
-          plugin and its free, read-only edition, MCP Server Lite.
+          plugin, its free, read-only edition MCP Server Lite, and Email Ticket Cleaner for GLPI.
         </p>
       </div>
       <div class="stack-card">
@@ -260,7 +310,7 @@
     <div class="wrap contact-inner">
       <h2 class="section-title">Get in touch</h2>
       <p class="section-lede">
-        Using GLPI and curious about the MCP Server plugin, or want to talk ITSM tooling?
+        Using GLPI and curious about our plugins, or want to talk ITSM tooling?
         Write to <a class="inline-link" href="mailto:sales@omnicom.digital">sales@omnicom.digital</a>.
         Security reports go to <a class="inline-link" href="mailto:security@omnicom.digital">security@omnicom.digital</a>.
       </p>
